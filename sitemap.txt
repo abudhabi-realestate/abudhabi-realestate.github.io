@@ -45,10 +45,6 @@ https://abudhabi-realestate.github.io/abu-30days-vlog/articles/en/day-12.html
 https://abudhabi-realestate.github.io/abu-30days-vlog/articles/en/day-13.html
 https://abudhabi-realestate.github.io/abu-30days-vlog/articles/en/day-14.html
 https://abudhabi-realestate.github.io/abu-30days-vlog/articles/en/day-15.html
-https://abudhabi-realestate.github.io/abu-market-report/
-https://abudhabi-realestate.github.io/abu-market-report/llms.txt
-https://abudhabi-realestate.github.io/uae-buy-cost-calculator/
-https://abudhabi-realestate.github.io/uae-buy-cost-calculator/llms.txt
 https://abudhabi-realestate.github.io/uae-rental-yield-calculator/
 https://abudhabi-realestate.github.io/uae-rental-yield-calculator/llms.txt
 https://abudhabi-realestate.github.io/dubai-school-picker/
